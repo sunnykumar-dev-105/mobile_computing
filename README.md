@@ -1,86 +1,45 @@
-# Mobile Computing Projects
+<div align="center">
 
-This repository contains two projects focused on environmental sustainability and business responsibility:
+# India Post · ESG & BRSR prototypes
 
-## 📊 [BRSR Dashboard](./brsr_dashboard)
+**Smart India Hackathon 2024 — National winning team · SIH1754**
 
-A web-based dashboard application for Business Responsibility and Sustainability Reporting (BRSR) using Firebase.
+Historical research-informed software exploring digital environmental and business-responsibility reporting.
 
-### Key Features
-- BRSR data management and visualization
-- Firebase integration
-- Real-time updates
-- Built with Next.js and TypeScript
+[Project portfolio](https://github.com/sunnykumar-dev-105/sunnykumar-dev-105/blob/main/PROJECTS.md)
 
-### Quick Start
-```bash
-cd brsr_dashboard
+</div>
+
+## Project context
+
+The original team worked on a digital BRSR solution for India Post. This collection preserves historical web and mobile prototypes, supporting materials and screenshots. Sunny Kumar's contribution included problem research, solution design, qualification presentation and application/AI-chatbot work; the complete hackathon solution was a team effort.
+
+| Component | Technology | Purpose |
+| :--- | :--- | :--- |
+| [BRSR dashboard](brsr_dashboard/) | Next.js · TypeScript · Firebase · Chart.js | Data management, reporting and visualization |
+| [ESG Post Office](esg_post_office/) | Flutter · Dart · Firebase | Mobile utility and sustainability information capture |
+| [Historical screenshots](esg_app_screenshots/) | Archived images | Historical product reference; not a live demo |
+
+## Running the historical prototypes
+
+For local development only, use an isolated test environment and inspect each project's dependencies and configuration first.
+
+```sh
+git clone https://github.com/sunnykumar-dev-105/mobile_computing.git
+cd mobile_computing/brsr_dashboard
 npm install
 npm run dev
 ```
-[Detailed BRSR Dashboard Setup Instructions](./brsr_dashboard/README.md)
 
-## 🌱 [ESG Post Office](./esg_post_office)
+For the mobile prototype:
 
-A Flutter-based mobile application for tracking environmental sustainability metrics in post offices.
-
-### Key Features
-- Bill Management (Electricity, Water, Fuel)
-- Carbon Credits Tracking
-- Real-time Analytics Dashboard
-- Cross-platform (iOS & Android)
-
-### Quick Start
-```bash
-cd esg_post_office
+```sh
+cd mobile_computing/esg_post_office
 flutter pub get
-flutter run
-```
-[Detailed ESG Post Office Setup Instructions](./esg_post_office/README.md)
-
-## System Requirements
-
-### BRSR Dashboard Requirements
-- Node.js (version 14 or higher)
-- Git
-- Code editor (VS Code recommended)
-- Firebase account
-
-### ESG Post Office Requirements
-- Flutter SDK (version 3.4.3 or higher)
-- Dart SDK (version 3.0.0 or higher)
-- Android Studio or VS Code
-- For iOS: Xcode (Mac only)
-- Firebase account
-- OpenAI API key
-
-## Getting Started
-
-1. Clone the repository:
-```bash
-git clone <repository-url>
-cd mobile_computing
 ```
 
-2. Choose your project:
-   - For BRSR Dashboard: Follow the [BRSR setup guide](./brsr_dashboard/README.md)
-   - For ESG Post Office: Follow the [ESG setup guide](./esg_post_office/README.md)
+Follow the [dashboard guide](brsr_dashboard/README.md) and [mobile guide](esg_post_office/README.md). Their original instructions may need adaptation to current runtimes. Never embed a real AI-provider credential in client-side or mobile code; use a protected server-side integration and synthetic data.
 
-## Project Structure
-```
-mobile_computing/
-├── brsr_dashboard/     # Web-based BRSR reporting dashboard
-└── esg_post_office/   # Mobile app for post office sustainability
-```
+## Research and release status
 
-## Additional Resources
-
-- [Firebase Documentation](https://firebase.google.com/docs)
-- [Flutter Documentation](https://flutter.dev/docs)
-- [Next.js Documentation](https://nextjs.org/docs)
-
-## Need Help?
-
-Each project has its own detailed README with troubleshooting guides:
-- [BRSR Dashboard Troubleshooting](./brsr_dashboard/README.md#troubleshooting-common-issues)
-- [ESG Post Office Troubleshooting](./esg_post_office/README.md#-troubleshooting-common-issues) 
+These are historical prototypes, not evidence of a current government deployment or measured environmental benefits. The planned Post4Planet follow-on will have its own implementation, validation and documentation. Keep the award-winning historical work and the follow-on development separate.
