@@ -10,6 +10,10 @@ Historical research-informed software exploring digital environmental and busine
 
 </div>
 
+**From the archive to Post4Planet** · [Project website](https://post4planet.pages.dev/) · [Interactive study](https://sunnykumar-dev-105.github.io/#post) · [New implementation](https://github.com/sunnykumar-dev-105/post4planet)
+
+The later research asks what a network should fund if every branch must retain an accessible service. It uses a fictional network to study that constraint.
+
 ## Project context
 
 The original team worked on a digital BRSR solution for India Post. This collection preserves historical web and mobile prototypes, supporting materials and screenshots. Sunny Kumar's contribution included problem research, solution design, qualification presentation and application/AI-chatbot work; the complete hackathon solution was a team effort.
